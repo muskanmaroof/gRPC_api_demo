@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+service StudentService {
+  rpc GetStudent (StudentRequest) returns (Student);
+}
+
+message StudentRequest { int32 student_id = 1; }
+message Student { int32 id = 1; string name = 2; string course = 3; }
